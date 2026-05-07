@@ -1,3 +1,8 @@
+# Tài liệu dặc tả
+
+- [Tài liệu đặc tả](./docs/SRS-he-thong-quan-ly-truong-mam-non.md)
+- [Tông quan dự án](./README.md)
+
 # Yeu cau cai dat
 
 - Nodejs version >= 18
